@@ -1,16 +1,34 @@
-## Hi there 👋
+# Olá, eu sou o Cauã 👋
 
-<!--
-**cauahenrike/cauahenrike** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Futuro desenvolvedor Back-end  
+📚 Estudante de Análise e Desenvolvimento de Sistemas  
+🚀 Evoluindo todos os dias  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologias
+
+- C#
+- Python
+- C
+- HTML
+- SQL
+- Git & GitHub
+
+---
+
+## 🎯 Objetivo
+
+Conquistar minha primeira oportunidade como desenvolvedor e crescer na área de tecnologia.
+
+---
+
+## 📚 Atualmente
+
+- Focado em Back-end  
+- Explorando Front-end  
+- Aprendendo Banco de Dados  
+
+---
+
+💡 "Evoluindo 1% todos os dias"
