@@ -1,34 +1,58 @@
-# Olá, eu sou o Cauã 👋
-
-💻 Futuro desenvolvedor Back-end  
-📚 Estudante de Análise e Desenvolvimento de Sistemas  
-🚀 Evoluindo todos os dias  
+# Olá a todos 👋  
+Eu sou o Cauã! Atualmente estudante de Análise e Desenvolvimento de Sistemas, focado em me tornar Desenvolvedor Back-End 🚀  
 
 ---
 
-## 🛠️ Tecnologias
+## 🛠️ Em aprendizado:
 
-- C#
-- Python
-- C
-- HTML
-- SQL
-- Git & GitHub
-
----
-
-## 🎯 Objetivo
-
-Conquistar minha primeira oportunidade como desenvolvedor e crescer na área de tecnologia.
+- Desenvolvimento em C#, Python e C  
+- Lógica de programação  
+- Estrutura de dados  
+- Manipulação de arquivos  
+- Git e GitHub  
 
 ---
 
-## 📚 Atualmente
+## 💼 Competências em desenvolvimento:
 
-- Focado em Back-end  
-- Explorando Front-end  
-- Aprendendo Banco de Dados  
+- Programação em C#, Python e C  
+- HTML (base de Front-end)  
+- Banco de dados (SQL)  
+- Versionamento com Git e GitHub  
+- Resolução de problemas e lógica  
 
 ---
 
-💡 "Evoluindo 1% todos os dias"
+## 🎓 Formação Acadêmica:
+
+- Análise e Desenvolvimento de Sistemas – (em andamento)  
+
+---
+
+## 💻 Alguns projetos:
+
+- Sistema Escolar (Python + C)  
+- Verificador de IP (Python)  
+- Calculadora com histórico (Python)  
+
+---
+
+## 🕹 Hobbies:
+
+- 🎮 Jogos  
+- 💻 Tecnologia  
+- 📚 Aprender programação  
+
+---
+
+## 💬 Contatos:
+
+- LinkedIn:  
+https://www.linkedin.com/in/caua-henrique-morais7/
+
+- Email:  
+cauahenriquemorais7@gmail.com  
+
+---
+
+💡 Em constante evolução, buscando minha primeira oportunidade como desenvolvedor.
