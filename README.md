@@ -1,58 +1,27 @@
-# Olá a todos 👋  
-Eu sou o Cauã! Atualmente estudante de Análise e Desenvolvimento de Sistemas, focado em me tornar Desenvolvedor Back-End 🚀  
+Olá! Eu sou o Cauã Henrique 👋
 
----
+🎓 Estudante de Análise e Desenvolvimento de Sistemas (ADS).
 
-## 🛠️ Em aprendizado:
+💻 Tenho interesse em desenvolvimento de software, com foco em Back-end, buscando aprimorar continuamente minhas habilidades técnicas e desenvolver soluções eficientes.
 
-- Desenvolvimento em C#, Python e C  
-- Lógica de programação  
-- Estrutura de dados  
-- Manipulação de arquivos  
-- Git e GitHub  
+🛠️ Tecnologias e conhecimentos:
 
----
+Python (nível intermediário)
+C e C#
+HTML, CSS e desenvolvimento Web
+SQL e banco de dados
+Git e GitHub
+APIs REST e Flask
 
-## 💼 Competências em desenvolvimento:
+🚀 Atualmente:
 
-- Programação em C#, Python e C  
-- HTML (base de Front-end)  
-- Banco de dados (SQL)  
-- Versionamento com Git e GitHub  
-- Resolução de problemas e lógica  
+Desenvolvendo projetos pessoais e acadêmicos.
+Aprimorando meus conhecimentos em programação e desenvolvimento Back-end.
+Estudando novas tecnologias e boas práticas de desenvolvimento.
 
----
+🎯 Objetivo profissional: Busco uma oportunidade de estágio ou como Desenvolvedor Júnior, onde possa aplicar meus conhecimentos, adquirir experiência prática e contribuir com projetos e equipes de desenvolvimento.
 
-## 🎓 Formação Acadêmica:
+📫 Contato e portfólio:
 
-- Análise e Desenvolvimento de Sistemas – (em andamento)  
-
----
-
-## 💻 Alguns projetos:
-
-- Sistema Escolar (Python + C)  
-- Verificador de IP (Python)  
-- Calculadora com histórico (Python)  
-
----
-
-## 🕹 Hobbies:
-
-- 🎮 Jogos  
-- 💻 Tecnologia  
-- 📚 Aprender programação  
-
----
-
-## 💬 Contatos:
-
-- LinkedIn:  
-https://www.linkedin.com/in/caua-henrique-morais7/
-
-- Email:  
-cauahenriquemorais7@gmail.com  
-
----
-
-💡 Em constante evolução, buscando minha primeira oportunidade como desenvolvedor.
+Portfólio: https://cauahenrike.github.io/portfolio/
+GitHub: https://github.com/cauahenrike
